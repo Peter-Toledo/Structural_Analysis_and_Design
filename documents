@@ -1,0 +1,53 @@
+
+# Structural Analysis of Steel Structures
+
+## 1. Project Overview
+
+Description of the structural system, engineering objectives, and project scope.
+
+## 2. Scope of Work
+
+- Structural modeling.
+- Load assignment.
+- Structural analysis.
+- Design and verification of structural elements.
+- Technical documentation.
+
+## 3. Methodology
+
+Description of the structural modeling approach, load cases, combinations, analysis criteria, and applicable design standards.
+
+## 4. Software and Tools
+
+- SAP2000
+- Microsoft Excel
+- Applicable RNE provisions
+- AISC provisions, where applicable
+
+## 5. Development and Results
+
+### 5.1 Structural Model
+
+![Structural model](images/structural_model.png)
+
+### 5.2 Load Assignment
+
+![Load assignments](images/load_assignments.png)
+
+### 5.3 Analysis Results
+
+![Analysis results](images/analysis_results.png)
+
+### 5.4 Structural Details
+
+![Structural details](images/structural_details.png)
+
+## 6. Conclusions
+
+Summary of the main engineering observations and results.
+
+## 7. Project Files
+
+- Calculation report.
+- Technical drawings.
+- Supporting calculations.
